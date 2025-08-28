@@ -1,0 +1,1 @@
+使用Arduino IDE上传过程序后会改变固件，固件怎么刷可以看官方的教程：https://github.com/SmartArduino/SZDOITWiKi/wiki/How-to-flash-firmware
